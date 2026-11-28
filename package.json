@@ -1,0 +1,35 @@
+{
+  "name": "tennis-traj-3d",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Browser-based 3D tennis shot trajectory reconstruction and replay system",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit -p tsconfig.json && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "test": "vitest run",
+    "eval": "tsx scripts/evaluate.ts",
+    "visual-check": "tsx scripts/visual-check.ts"
+  },
+  "dependencies": {
+    "@babylonjs/core": "9.38.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "zustand": "5.1.0"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.3.0",
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "jsdom": "^31.0.1",
+    "playwright-core": "^1.56.0",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "vite": "8.4.0",
+    "vitest": "5.1.2"
+  }
+}
