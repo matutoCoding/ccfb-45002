@@ -1,0 +1,26 @@
+{
+  "name": "tennis-3d-replay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "网球落点三维重建回放系统 (TypeScript + Babylon.js + Web Worker + IndexedDB)",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "validate": "tsx scripts/validate.ts",
+    "validate:noise": "tsx scripts/validate.ts --sweep",
+    "e2e": "tsx scripts/e2e-smoke.ts",
+    "test": "tsx scripts/validate.ts && tsc --noEmit"
+  },
+  "dependencies": {
+    "@babylonjs/core": "^7.34.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "playwright": "^1.49.1",
+    "tsx": "^4.19.2",
+    "typescript": "~5.6.3",
+    "vite": "^5.4.11"
+  }
+}

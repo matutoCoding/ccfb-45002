@@ -1,3 +1,9 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+validation-report*.json
+
 .env
 .env.*
 !.env.example
@@ -12,7 +18,6 @@ secrets.*
 credentials*.json
 .npmrc
 .pypirc
-node_modules/
 __pycache__/
 .venv/
 venv/
